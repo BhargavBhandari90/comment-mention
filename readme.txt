@@ -13,7 +13,7 @@ Mention or tag users in WordPress comments without needing BuddyPress! Automatic
 
 == Description ==
 
-Enable user tagging in WordPress comments using @mentions. Automatically email tagged users. Works with bbPress and WooCommerce too.
+Enable user tagging in WordPress comments using `@mentions`. Automatically email tagged users. Works with bbPress and WooCommerce too.
 
 **Key features:**
 
