@@ -9,29 +9,31 @@ Requires PHP: 5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Mention or tag users in WordPress comments without needing BuddyPress! Automatically notify tagged/mentioned users via email. Also supports bbPress.
+Tag and mention users in WordPress comments with @username — no BuddyPress needed! Notify tagged users via email. Supports bbPress & WooCommerce.
 
 == Description ==
 
-Enable user tagging in WordPress comments using `@mentions`. Automatically email tagged users. Works with bbPress and WooCommerce too.
+**Comment Mention** lets you easily enable user tagging with @mentions in your WordPress comments — no BuddyPress required!
+
+When someone tags or mentions a user by typing `@username` in a comment, the tagged user receives an email notification. Perfect for blogs, communities, and discussion-based sites.
 
 **Key features:**
 
 - Simple and lightweight — works with the native WordPress comment system.
-- Mention users by typing `@username`.
-- Sends customizable email notifications to mentioned users.
+- Tag or mention users by typing `@username`.
+- Sends customizable email notifications to tagged users.
 - Backend settings to customize email subject and content.
-- Compatible with bbPress — mention users in forum topics and replies.
-- Compatible with WooCommerce - mention users in product reviews.
+- Compatible with bbPress — tag users in forum topics and replies.
+- Compatible with WooCommerce - tag users in product reviews.
 
 == FREE Plugin Compatibility ==
 
-- bbPress - Mention users in topics & replies.
-- WooCommerce - Mention users in product reviews.
+- bbPress - Tag users in topics & replies.
+- WooCommerce - Tag users in product reviews.
 
 **Watch it in action:**
 
-https://www.youtube.com/watch?v=Nz47aKJhsKQ
+https://www.youtube.com/watch?v=tKGA3Yz0WuA
 
 ---
 
@@ -39,11 +41,11 @@ https://www.youtube.com/watch?v=Nz47aKJhsKQ
 
 Upgrade to **Comment Mention Pro** to unlock advanced features:
 
-- Autocomplete search by first name, last name, or display name while mentioning.
-- Enable mentions in page comments.
-- Option to disable email notifications for mentions.
-- Future: Mention by first & last name (under development).
-- Extra controls for role-based mention restrictions.
+- Autocomplete search by first name, last name, or display name while tagging.
+- Enable user tagging in page comments.
+- Option to disable email notifications for tags/mentions.
+- Future: Tag users by first & last name (under development).
+- Extra controls for role-based tagging restrictions.
 - Additional hooks and filters for developers.
 
 🛠️ Go to **wp-admin → Comment Mention** to enable pro features.
@@ -55,8 +57,8 @@ Upgrade to **Comment Mention Pro** to unlock advanced features:
 
 == Pro Plugin Compatibility ==
 
-- [GamiPress](https://gamipress.com/?ref=203) — reward users with points, achievements, or ranks when they mention or get mentioned.
-- [MemberPress](https://memberpress.com/) — integrate mentions into membership sites.
+- [GamiPress](https://gamipress.com/?ref=203) — reward users with points, achievements, or ranks when they tag or get tagged.
+- [MemberPress](https://memberpress.com/) — integrate user tagging into membership sites.
 
 ---
 
@@ -70,7 +72,7 @@ Upgrade to **Comment Mention Pro** to unlock advanced features:
 
 == Screenshots ==
 
-1. Mention the user by typing `@` in the comment box.
+1. Tag the user by typing `@` in the comment box.
 2. Admin settings screen for free plugin.
 3. Admin settings screen for pro plugin.
 
