@@ -9,13 +9,11 @@ Requires PHP: 5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Mention users in WordPress comments without needing BuddyPress! Automatically notify mentioned users via email. Also supports bbPress.
+Mention or tag users in WordPress comments without needing BuddyPress! Automatically notify tagged/mentioned users via email. Also supports bbPress.
 
 == Description ==
 
-**Comment Mention** lets you easily enable @mentions in your WordPress comments — no BuddyPress required!
-
-When someone mentions a user by typing `@username` in a comment, the mentioned user receives an email notification. Perfect for blogs, communities, and discussion-based sites.
+Enable user tagging in WordPress comments using @mentions. Automatically email tagged users. Works with bbPress and WooCommerce too.
 
 **Key features:**
 
