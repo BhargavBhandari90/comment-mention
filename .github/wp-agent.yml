@@ -1,0 +1,19 @@
+plugin:
+  slug: comment-mention
+  main_file: comment-mention.php
+  version_constant: CMT_MNTN_VERSION
+source: wporg
+notify:
+  assignee: BhargavBhandari90
+triage:
+  provider: openai-compatible
+  base_url: https://generativelanguage.googleapis.com/v1beta/openai
+  model: gemini-3.8-flash
+  min_confidence: 0.7
+  max_topics_per_run: 5
+  max_topic_age_days: 7
+fix:
+  max_turns: 30
+release:
+  bump: patch
+  wporg_deploy: false
