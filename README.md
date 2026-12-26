@@ -6,7 +6,7 @@
 **Donate link:** https://www.paypal.me/BnB90/50  
 **Tags:** comments, mention, email, user, bbpress  
 **Requires at least:** 5.0
-**Tested up to:** 7.0  
+**Tested up to:** 7.2  
 **Stable tag:** 2.0.1
 **Requires PHP:** 5.6  
 **License:** GPLv2 or later  
