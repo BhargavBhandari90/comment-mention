@@ -340,7 +340,7 @@ class CommentMentionMain {
 
 					$cmt_mntn_email_enabled = ! empty( get_user_meta( $cmt_mntn_user_id, 'cmt_mntn_email_notification_status', true ) ) ? get_user_meta( $cmt_mntn_user_id, 'cmt_mntn_email_notification_status', true ) : 'false';
 					if ( ! empty( $cmt_mntn_email_enabled ) && 'true' === $cmt_mntn_email_enabled ) {
-						return;
+						continue;
 					}
 				}
 
