@@ -6,7 +6,7 @@
  * Author URI:      https://bhargavb.com
  * Text Domain:     comment-mention
  * Domain Path:     /languages
- * Version:         2.0.1
+ * Version:         2.0.2
  *
  * @package         Comment_Mention
  */
@@ -21,7 +21,7 @@ if ( ! defined( 'CMT_MNTN_VERSION' ) ) {
 	/**
 	 * The version of the plugin.
 	 */
-	define( 'CMT_MNTN_VERSION', '2.0.1' );
+	define( 'CMT_MNTN_VERSION', '2.0.2' );
 }
 if ( ! defined( 'CMT_MNTN_PATH' ) ) {
 	/**
