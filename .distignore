@@ -9,5 +9,6 @@ webpack.config.js
 
 .git/
 .github/
+.claude/
 src/
 node_modules/
